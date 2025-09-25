@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Socializing Site</title>
+    <style>
+        body {
+            background: #f0f2f5;
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        .header {
+            background: #fff;
+            padding: 1.2rem 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .header .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #0077cc;
+        }
+        .header .nav {
+            display: flex;
+            gap: 1.5rem;
+        }
+        .header .nav a {
+            color: #333;
+            text-decoration: none;
+            font-size: 1.05rem;
+            transition: color 0.2s;
+        }
+        .header .nav a:hover {
+            color: #0077cc;
+        }
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 2rem auto;
+            gap: 2rem;
+        }
+        .sidebar {
+            background: #fff;
+            border-radius: 1.2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            padding: 2rem 1.5rem;
+            width: 300px;
+            min-width: 220px;
+            text-align: center;
+        }
+        .sidebar img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 0.7rem;
+        }
+        .sidebar .name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.2rem;
+        }
+        .sidebar .username {
+            color: #888;
+            font-size: 1rem;
+            margin-bottom: 0.7rem;
+        }
+        .sidebar .bio {
+            font-size: 0.98rem;
+            color: #444;
+            margin-bottom: 1.2rem;
+        }
+        .sidebar .social {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .sidebar .social a {
+            color: #0077cc;
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+        .main-feed {
+            flex: 1;
+            min-width: 0;
+        }
+        .post {
+            background: #fff;
+            border-radius: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+        .post .post-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.7rem;
+        }
+        .post .post-header img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .post .post-header .post-author {
+            font-weight: bold;
+            font-size: 1.05rem;
+        }
+        .post .post-content {
+            font-size: 1.05rem;
+            color: #333;
+        }
+    </style>
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">SocializeMe</div>
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">Friends</a>
+            <a href="#">Messages</a>
+            <a href="#">Profile</a>
+            <a href="#">Logout</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="sidebar">
+            <img src="profile_pic1.jpg" alt="Profile Picture">
+            <div class="name">John Doe</div>
+            <div class="username">@johndoe</div>
+            <div class="bio">Explorer. Foodie. Love to meet new people and share stories.</div>
+            <div class="social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="main-feed">
+            <div class="post">
+                <div class="post-header">
+                    <img src="profile_pic2.jpg" alt="User">
+                    <div class="post-author">Jane Smith</div>
+                </div>
+                <div class="post-content">
+                    Had a great time at the beach today! 🌊☀️
+                </div>
+            </div>
+            <div class="post">
+                <div class="post-header">
+                    <img src="profile_pic3.jpg" alt="User">
+                    <div class="post-author">Alex Lee</div>
+                </div>
+                <div class="post-content">
+                    Excited to start a new project with amazing people!
+                </div>
+            </div>
+            <!-- Add more posts here -->
+        </div>
+    </div>
+</body>
+</html>
